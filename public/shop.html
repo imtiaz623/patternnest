@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shop sewing patterns | PatternNest</title><meta name="description" content="Browse and filter digital sewing patterns by category, price and popularity.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="PatternNest">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M5 4h8l3 4 3-4h8l-3 10 3 14H5l3-14z' fill='none' stroke='%230f6b66' stroke-width='2.5' stroke-dasharray='4 3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/styles.css"></head><body>
+<div id="site-header"></div>
+<main class="wrap"><div class="crumbs" id="crumbs"></div><div class="shop">
+<form class="filters" id="filters" aria-label="Filters"><h3 style="margin-top:0">Categories</h3><ul id="cat-tree"></ul>
+<h3>Search</h3><div class="field"><label class="sr" for="fq">Search</label><input id="fq" name="q" type="search" placeholder="Search patterns"></div>
+<h3>Price</h3><div style="display:flex;gap:8px"><div><label class="sr" for="fmin">Min price</label><input id="fmin" name="min" type="number" min="0" placeholder="Min"></div><div><label class="sr" for="fmax">Max price</label><input id="fmax" name="max" type="number" min="0" placeholder="Max"></div></div>
+<div style="display:flex;gap:8px;margin-top:12px"><button class="btn sm">Apply</button><button type="button" class="btn ghost sm" id="clear">Clear</button></div></form>
+<section><div class="bar"><div><h1 id="title" style="margin:0;font-size:1.8rem">Shop</h1><span class="muted" id="count"></span></div>
+<div><label class="sr" for="sort">Sort by</label><select id="sort" name="sort"><option value="newest">Newest</option><option value="bestselling">Best selling</option><option value="price_asc">Price: low to high</option><option value="price_desc">Price: high to low</option></select></div></div>
+<div class="grid" id="grid"></div><div class="pager" id="pager"></div></section></div></main>
+<div id="site-footer"></div>
+<script type="module" src="/js/shop.js"></script></body></html>

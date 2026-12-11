@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /account.html
+Disallow: /checkout.html
+Disallow: /cart.html
+Disallow: /api/
+
+Sitemap: https://YOUR-DOMAIN.com/sitemap.xml

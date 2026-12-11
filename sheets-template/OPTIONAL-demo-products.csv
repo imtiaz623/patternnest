@@ -1,0 +1,4 @@
+product_id,title,slug,description,price,sale_price,category_id,subcategory_id,image_url,pdf_file_id,status,created_at,gallery_urls,sizes,skill_level,materials,specifications,file_format,is_demo
+demo_1,[DEMO] Sample A-line dress,demo-sample-a-line-dress,Placeholder product to preview the layout. Not for sale.,1500,1200,c01,c01s01,,,published,2026-12-11T10:21:20.538489Z,,S|M|L,Beginner,,Pages: demo,PDF,TRUE
+demo_2,[DEMO] Sample tote bag,demo-sample-tote-bag,Placeholder product to preview the layout. Not for sale.,800,,c04,c04s01,,,published,2026-12-11T10:21:20.538533Z,,S|M|L,Beginner,,Pages: demo,PDF,TRUE
+demo_3,[DEMO] Sample soft toy,demo-sample-soft-toy,Placeholder product to preview the layout. Not for sale.,950,,c08,c08s03,,,published,2026-12-11T10:21:20.538541Z,,S|M|L,Beginner,,Pages: demo,PDF,TRUE

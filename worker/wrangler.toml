@@ -1,0 +1,26 @@
+name = "patternnest-api"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+# Same-origin routing: replace example.com with your custom domain (zone must be on Cloudflare).
+# routes = [
+#   { pattern = "example.com/api/*", zone_name = "example.com" },
+#   { pattern = "example.com/sitemap.xml", zone_name = "example.com" }
+# ]
+
+[vars]
+SITE_URL = "http://localhost:8788"          # public URL of the Pages site (no trailing slash)
+API_ORIGIN = "http://localhost:8787"        # public URL where THIS worker is reachable
+ALLOWED_ORIGIN = "http://localhost:8788"    # only needed when frontend and API are on different origins
+SAFEPAY_ENV = "sandbox"                     # sandbox | production
+SAFEPAY_AMOUNT_UNIT = "major"               # major (1000.00 PKR) | minor (100000). CONFIRM in sandbox, see README
+CURRENCY = "PKR"
+DOWNLOAD_EXPIRY_DAYS = "30"
+MAX_DOWNLOADS = "5"
+MAIL_FROM = "PatternNest <orders@example.com>"
+ADMIN_EMAILS = "you@example.com"            # comma separated
+
+# Secrets (set with `wrangler secret put NAME`, never commit):
+# GOOGLE_SERVICE_ACCOUNT_EMAIL, GOOGLE_PRIVATE_KEY, SHEET_ID,
+# SAFEPAY_API_KEY, SAFEPAY_SECRET_KEY, SAFEPAY_WEBHOOK_SECRET,
+# JWT_SECRET, DOWNLOAD_SECRET, RESEND_API_KEY
